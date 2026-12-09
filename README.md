@@ -1,16 +1,11 @@
-## Hi there 👋
+Hey there, I'm Allwin Charles. 👋
+<br>
+I'm an Android Developer passionate about building reliable, scalable, and user-friendly mobile applications.
+<br>
+I enjoy solving complex technical problems, exploring modern Android development practices, and continuously improving my engineering skills.
 
-<!--
-**allw1n/allw1n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👨‍💻 About Me
+- 📱 Experienced in native Android application development.
+- 🚀 Building applications with Kotlin and Jetpack Compose.
+- 🏗️ Interested in software architecture, clean code, and maintainability.
+- 🌱 Committed to continuous learning and professional growth.
